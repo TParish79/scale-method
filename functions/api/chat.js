@@ -182,7 +182,8 @@ export async function onRequestPost(context) {
         "anthropic-version": "2023-06-01",
       },
       body: JSON.stringify({
-        model: "claude-sonnet-4-5",
+        model: "claude-sonnet-5-5",
+        thinking: { type: "between_tools" },
         max_tokens: 1024,
         system: SYSTEM_PROMPT,
         messages,
